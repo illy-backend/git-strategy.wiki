@@ -1,7 +1,7 @@
 Welcome to the git-strategy wiki!
 
-```mermaid
-gitGraph
+
+gitGraph:
 	commit
 
 	branch release/2.0
