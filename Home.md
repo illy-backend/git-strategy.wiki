@@ -1,6 +1,9 @@
 Welcome to the git-strategy wiki!
 
-```mermaid
+```mermaid 
+---
+title: example git diagram
+---
 gitGraph
 	commit
 
