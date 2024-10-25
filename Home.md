@@ -41,8 +41,12 @@ gitGraph
 	merge hotfix/2.1.1
 	commit tag: "2.1.1"
 
+        checkout release/2.0
+        merge hotfix/2.1.1
+        commit tag: "2.0.2"
+
 	checkout main
-	merge hotfix/2.1.1
+	merge hotfix/2.0.1
 	commit
 
 ```
