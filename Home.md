@@ -48,4 +48,3 @@ gitGraph:
 
 	checkout main
 	commit
-```
