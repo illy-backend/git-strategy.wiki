@@ -1,4 +1,3 @@
-Welcome to the git-strategy wiki!
 
 ```mermaid 
 ---
